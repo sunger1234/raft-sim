@@ -1,0 +1,10 @@
+# Compiled binaries
+/raft-sim
+/bin/
+
+# Test and coverage artifacts
+*.test
+coverage.out
+
+# Editor and OS noise
+.DS_Store
